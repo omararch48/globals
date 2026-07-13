@@ -1,0 +1,73 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*_syntax.xml
+
+# Python environments and local configuration
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+*.local
+
+# Packaging and build artifacts
+build/
+dist/
+downloads/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+wheelhouse/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# AI agents, assistants, and generated configuration
+.agents/
+.agent/
+.codex/
+.claude/
+.cursor/
+.continue/
+.windsurf/
+.cline/
+.roo/
+.aider*
+.amazonq/
+.openhands/
+.gemini/
+.copilot/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+AI_INSTRUCTIONS.md
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+
+# Links: track Markdown files only
+links/*
+!links/*.md
